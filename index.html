@@ -1,41 +1,89 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidade — OLivro</title>
+  <title>Política de Privacidade — iCurrículo</title>
+  <meta name="description" content="Política de Privacidade oficial do iCurrículo. Saiba como seus dados são mantidos 100% seguros e armazenados exclusivamente no seu próprio dispositivo." />
   
-  <!-- Google Fonts -->
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Política de Privacidade — iCurrículo" />
+  <meta property="og:description" content="Sua privacidade é nossa prioridade absoluta. O iCurrículo armazena seus dados 100% localmente no seu dispositivo com máxima segurança." />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Google Fonts: Bitter & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     /* 
-      OLivro Web Design System — Human Design Tokens 
-      Fibonacci: 4, 8, 13, 21, 34, 55, 89
+      iCurrículo Web Design System — Identidade "Tinta & Papel"
+      Tokens extraídos diretamente do AppColors do Flutter:
+      Primary: #1F3D2E (Verde Tinta Profundo)
+      Primary Dark: #163224
+      Primary Light: #82BBA0 (Tinta Iluminado)
+      Secondary: #A2761F (Latão Premium)
+      Tertiary: #A8553A (Argila Quente)
+      Surface/BG: #F7F3EA (Papel Marfim)
+      Surface Dark: #181B19 (Papel Noturno)
+      Text: #221F1C (Grafite Escuro)
+      Text Light: #524C46 (Grafite Médio)
+      Border: #D8D1C7 (Linhas Suaves)
     */
+
     :root {
-      --primary: #CFB53B; /* Ouro Antigo */
-      --primary-dark: #A6902E;
-      --secondary: #002366; /* Azul Profundo */
-      --accent: #002366;
-      --text: #1A1A2E;
-      --text-light: #595750;
-      --bg: #FAFAF8;
-      --card-bg: #FFFFFF;
-      --border: #E8E6DF;
-      --radius: 13px;
-      --shadow: 0 4px 21px rgba(0, 0, 0, 0.05);
+      --primary:           #1F3D2E;
+      --primary-dark:      #163224;
+      --primary-light:     #82BBA0;
+      --primary-container: #D6E8DE;
+      --secondary:         #A2761F;
+      --secondary-light:   #F6E8C3;
+      --tertiary:          #A8553A;
+      --tertiary-light:    #FCDED5;
       
+      --bg:                #F7F3EA;
+      --card-bg:           #FFFFFF;
+      --text:              #221F1C;
+      --text-light:        #524C46;
+      --border:            #D8D1C7;
+      --border-subtle:     #E8E2D7;
+      --shadow:            0 10px 30px rgba(31, 61, 46, 0.07);
+      --glass-bg:          rgba(247, 243, 234, 0.85);
+      --glass-border:      rgba(31, 61, 46, 0.15);
+      --radius:            16px;
+      --radius-sm:         10px;
+
       /* Fibonacci Spacing */
-      --sp-xs: 4px;
-      --sp-sm: 8px;
-      --sp-md: 13px;
-      --sp-lg: 21px;
-      --sp-xl: 34px;
-      --sp-xxl: 55px;
+      --sp-xs:   4px;
+      --sp-sm:   8px;
+      --sp-md:   13px;
+      --sp-lg:   21px;
+      --sp-xl:   34px;
+      --sp-xxl:  55px;
       --sp-huge: 89px;
+    }
+
+    [data-theme="dark"] {
+      --primary:           #82BBA0;
+      --primary-dark:      #1F3D2E;
+      --primary-light:     #A3D4BD;
+      --primary-container: #1A3428;
+      --secondary:         #E1B964;
+      --secondary-light:   #4D380C;
+      --tertiary:          #E89278;
+      --tertiary-light:    #4A180C;
+
+      --bg:                #181B19;
+      --card-bg:           #212623;
+      --text:              #F7F3EA;
+      --text-light:        #B5AEA6;
+      --border:            #363C38;
+      --border-subtle:     #2B312D;
+      --shadow:            0 10px 35px rgba(0, 0, 0, 0.45);
+      --glass-bg:          rgba(24, 27, 25, 0.85);
+      --glass-border:      rgba(130, 187, 160, 0.2);
     }
 
     * {
@@ -48,24 +96,99 @@
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.618;
+      line-height: 1.68;
       font-size: 16px;
       -webkit-font-smoothing: antialiased;
+      transition: background-color 0.3s ease, color 0.3s ease;
     }
 
-    /* Gradient Top Bar */
+    /* Top Bar Decorative Gradient (Tinta, Latão e Argila) */
     .top-bar {
-      height: var(--sp-sm);
+      height: 6px;
       width: 100%;
-      background: linear-gradient(to right, var(--primary) 0%, var(--secondary) 100%);
+      background: linear-gradient(to right, #1F3D2E 0%, #A2761F 50%, #A8553A 100%);
       position: fixed;
       top: 0;
+      left: 0;
       z-index: 100;
     }
 
+    /* Header Nav & Theme Switcher */
+    .top-nav {
+      position: fixed;
+      top: 6px;
+      left: 0;
+      right: 0;
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--glass-border);
+      z-index: 90;
+      padding: var(--sp-md) var(--sp-lg);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-sm);
+      text-decoration: none;
+    }
+
+    .nav-logo-icon {
+      width: 34px;
+      height: 34px;
+      background: var(--primary);
+      color: #FFFFFF;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bitter', serif;
+      font-weight: 900;
+      font-size: 18px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav-brand-text {
+      font-family: 'Bitter', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.5px;
+    }
+
+    .nav-brand-text span {
+      color: var(--secondary);
+    }
+
+    .theme-toggle-btn {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+
+    .theme-toggle-btn:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* Main Container */
     .container {
-      max-width: 800px;
-      margin: var(--sp-huge) auto;
+      max-width: 840px;
+      margin: 110px auto var(--sp-huge) auto;
       padding: 0 var(--sp-lg);
     }
 
@@ -75,6 +198,7 @@
       box-shadow: var(--shadow);
       padding: var(--sp-xxl);
       border: 1px solid var(--border);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
     }
 
     header {
@@ -82,26 +206,44 @@
       text-align: center;
     }
 
-    .brand {
-      display: inline-block;
-      font-family: 'Bitter', serif;
-      font-weight: 900;
-      font-size: 34px;
-      color: var(--accent);
-      margin-bottom: var(--sp-sm);
-      letter-spacing: -1px;
+    .brand-hero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--sp-md);
+      margin-bottom: var(--sp-md);
     }
 
-    .brand span {
-      color: var(--primary);
+    .brand-icon-large {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      box-shadow: 0 6px 16px rgba(31, 61, 46, 0.25);
+    }
+
+    .brand-hero-title {
+      font-family: 'Bitter', serif;
+      font-weight: 900;
+      font-size: 40px;
+      color: var(--text);
+      letter-spacing: -1.2px;
+    }
+
+    .brand-hero-title span {
+      color: var(--secondary);
     }
 
     h1 {
       font-family: 'Bitter', serif;
-      font-size: 42px;
+      font-size: 34px;
       font-weight: 700;
       color: var(--text);
-      line-height: 1.2;
+      line-height: 1.25;
       margin-bottom: var(--sp-md);
     }
 
@@ -111,31 +253,62 @@
       font-weight: 500;
       display: flex;
       justify-content: center;
+      align-items: center;
       gap: var(--sp-md);
       margin-bottom: var(--sp-xl);
+      flex-wrap: wrap;
     }
 
-    .meta b {
+    .meta b { color: var(--primary); }
+
+    .badge {
+      background: var(--primary-container);
       color: var(--primary-dark);
+      padding: 3px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    [data-theme="dark"] .badge {
+      background: rgba(130, 187, 160, 0.2);
+      color: #82BBA0;
     }
 
     hr {
       border: 0;
-      border-top: 1px solid var(--border);
+      border-top: 1px solid var(--border-subtle);
       margin: var(--sp-xl) 0;
     }
 
     h2 {
       font-family: 'Bitter', serif;
-      font-size: 26px;
+      font-size: 24px;
       font-weight: 700;
-      color: var(--accent);
+      color: var(--primary);
       margin-top: var(--sp-xl);
       margin-bottom: var(--sp-md);
+      display: flex;
+      align-items: center;
+      gap: var(--sp-sm);
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 5px;
+      height: 24px;
+      background: var(--secondary);
+      border-radius: 3px;
+      flex-shrink: 0;
     }
 
     p {
       margin-bottom: var(--sp-lg);
+      color: var(--text);
     }
 
     ul, ol {
@@ -147,22 +320,80 @@
       margin-bottom: var(--sp-sm);
     }
 
-    blockquote {
-      background-color: #F8F9FA;
+    strong {
+      color: var(--text);
+    }
+
+    /* Modern Highlight Cards */
+    .highlight-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
       border-left: 4px solid var(--primary);
+      border-radius: var(--radius-sm);
       padding: var(--sp-lg);
       margin: var(--sp-xl) 0;
-      border-radius: 0 var(--sp-sm) var(--sp-sm) 0;
-      font-style: italic;
+      transition: all 0.2s ease;
     }
 
-    blockquote strong {
-      color: var(--primary-dark);
-      display: block;
+    .highlight-box.gold {
+      border-left-color: var(--secondary);
+      background: linear-gradient(135deg, var(--bg) 0%, var(--secondary-light) 250%);
+    }
+
+    .highlight-box.clay {
+      border-left-color: var(--tertiary);
+    }
+
+    .highlight-box h3 {
+      font-family: 'Bitter', serif;
+      color: var(--primary);
+      font-size: 20px;
+      margin-bottom: var(--sp-sm);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .highlight-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Grid Feature Highlights */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: var(--sp-md);
+      margin: var(--sp-xl) 0;
+    }
+
+    .feature-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: var(--sp-lg);
+      text-align: left;
+    }
+
+    .feature-icon {
+      font-size: 28px;
+      margin-bottom: var(--sp-sm);
+      display: inline-block;
+    }
+
+    .feature-card h4 {
+      font-family: 'Bitter', serif;
+      font-size: 18px;
+      color: var(--text);
       margin-bottom: var(--sp-xs);
-      font-style: normal;
     }
 
+    .feature-card p {
+      font-size: 14px;
+      color: var(--text-light);
+      margin-bottom: 0;
+    }
+
+    /* Contact Block */
     .contact-list {
       list-style: none;
       padding-left: 0;
@@ -171,19 +402,53 @@
     .contact-list li {
       display: flex;
       align-items: center;
-      gap: var(--sp-sm);
+      gap: var(--sp-md);
+      margin-bottom: var(--sp-md);
+      padding: var(--sp-md) var(--sp-lg);
+      background: var(--bg);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
     }
 
-    .contact-list a {
-      color: var(--primary-dark);
+    .contact-icon {
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+
+    .contact-info strong {
+      display: block;
+      font-size: 15px;
+    }
+
+    .contact-info a {
+      color: var(--primary);
       text-decoration: none;
       font-weight: 600;
       transition: color 0.2s ease;
     }
 
-    .contact-list a:hover {
+    .contact-info a:hover {
       color: var(--secondary);
       text-decoration: underline;
+    }
+
+    .copy-email-btn {
+      margin-left: auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: var(--text-light);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .copy-email-btn:hover {
+      background: var(--primary);
+      color: #FFFFFF;
+      border-color: var(--primary);
     }
 
     footer {
@@ -192,149 +457,350 @@
       color: var(--text-light);
       font-size: 14px;
       padding-bottom: var(--sp-xxl);
+      line-height: 1.8;
     }
 
-    /* Responsive Refinements */
-    @media (max-width: 600px) {
+    footer strong {
+      color: var(--primary);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--primary-dark);
+      color: #FFFFFF;
+      padding: 12px 24px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      z-index: 200;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* Responsividade Premium */
+    @media (max-width: 650px) {
       .container {
-        margin-top: var(--sp-xl);
+        margin-top: 90px;
         padding: 0 var(--sp-sm);
       }
+
       .card {
         padding: var(--sp-lg) var(--sp-md);
-        border-radius: var(--sp-sm);
       }
-      .brand {
-        font-size: 26px;
+
+      .brand-hero-title {
+        font-size: 30px;
       }
+
       h1 {
-        font-size: 28px;
+        font-size: 24px;
       }
+
       h2 {
-        font-size: 21px;
+        font-size: 20px;
       }
+
       .meta {
         flex-direction: column;
         gap: var(--sp-xs);
       }
-      .meta span:nth-child(2) {
-        display: none; /* Hide the bullet separator */
-      }
-      blockquote {
-        padding: var(--sp-md);
-        margin: var(--sp-lg) 0;
-      }
-    }
 
-    @media (max-width: 400px) {
-      body {
-        font-size: 15px;
+      .contact-list li {
+        flex-wrap: wrap;
       }
-      h1 {
-        font-size: 24px;
-      }
-      .card {
-        padding: var(--sp-md) var(--sp-sm);
+
+      .copy-email-btn {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+        margin-top: 6px;
       }
     }
   </style>
 </head>
 <body>
 
+  <!-- Barra Decorativa Superior -->
   <div class="top-bar"></div>
 
+  <!-- Navegação Fixa com Logo e Theme Switcher -->
+  <nav class="top-nav">
+    <a href="#" class="nav-brand">
+      <div class="nav-logo-icon">iC</div>
+      <div class="nav-brand-text">i<span>Currículo</span></div>
+    </a>
+    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar Tema">
+      <span id="theme-icon">🌙</span>
+      <span id="theme-text">Modo Escuro</span>
+    </button>
+  </nav>
+
+  <!-- Container Principal -->
   <div class="container">
     <div class="card">
+      
+      <!-- Cabeçalho Institucional -->
       <header>
-        <div class="brand">O<span>Livro</span></div>
-        <h1>Política de Privacidade</h1>
+        <div class="brand-hero">
+          <div class="brand-icon-large">📄</div>
+          <div class="brand-hero-title">i<span>Currículo</span></div>
+        </div>
+        <h1>Política de Privacidade & Proteção de Dados</h1>
         <div class="meta">
+          <span class="badge">🔒 100% Armazenamento Local</span>
+          <span class="badge">🛡️ LGPD Compliant</span>
           <span>Versão <b>1.0</b></span>
           <span>•</span>
-          <span>Vigência: <b>31 de maio de 2026</b></span>
+          <span>Vigência: <b>16 de Agosto de 2026</b></span>
         </div>
       </header>
 
+      <!-- Destaque Inicial: Compromisso Local-First -->
+      <div class="highlight-box gold">
+        <h3>🛡️ Privacidade em Primeiro Lugar (Local-First)</h3>
+        <p>
+          O <strong>iCurrículo</strong> foi desenvolvido sob o princípio do <em>Privacidade por Design</em>. 
+          Todas as suas informações profissionais, dados pessoais e imagens preenchidos no aplicativo são 
+          <strong>armazenados exclusivamente na memória local do seu smartphone</strong>. Não copiamos, 
+          não enviamos para servidores externos e não comercializamos nenhum dado dos nossos usuários.
+        </p>
+      </div>
+
+      <!-- Seção 1: Considerações Gerais -->
       <section>
         <h2>1. Considerações Gerais</h2>
         <p>
-          A sua privacidade é importante para nós. É política do <strong>OLivro</strong>
-          respeitar a sua privacidade em relação a qualquer informação pessoal que
-          possamos coletar durante o uso do aplicativo.
+          Esta Política de Privacidade descreve o compromisso do <strong>iCurrículo</strong> em proteger e respeitar a sua privacidade. 
+          Nosso objetivo é oferecer uma ferramenta elegante, ágil e intuitiva para que você possa criar, formatar e exportar currículos profissionais de alto impacto com facilidade e total segurança.
+        </p>
+        <p>
+          O iCurrículo atua em integral conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)</strong> 
+          e com as diretrizes internacionais de proteção de dados e privacidade em dispositivos móveis.
         </p>
       </section>
 
       <hr />
 
+      <!-- Seção 2: Armazenamento e Ausência de Servidores Centrais -->
       <section>
-        <h2>2. Coleta e Armazenamento Local</h2>
+        <h2>2. Armazenamento de Dados 100% Interno</h2>
         <p>
-          O OLivro foi projetado para operar com o máximo de privacidade
-          possível. A maior parte dos seus dados, como histórico de leitura,
-          favoritos e marcações, é armazenada localmente no seu dispositivo
-          através do banco de dados interno.
+          Diferente de plataformas baseadas na nuvem que exigem a criação de contas ou transmitem seus dados para a internet, o <strong>iCurrículo opera de forma autônoma no seu próprio dispositivo</strong>:
         </p>
-        <p>
-          Apenas dados essenciais de autenticação são comunicados com
-          nossos servidores para permitir o acesso e sincronização básica.
-          Nenhuma informação pessoal sensível é comercializada.
-        </p>
+        
+        <div class="features-grid">
+          <div class="feature-card">
+            <span class="feature-icon">📱</span>
+            <h4>Armazenamento no Próprio Aparelho</h4>
+            <p>Seus dados cadastrais e profissionais (como nome, contato, histórico, formação e foto) são salvos de forma privada exclusivamente na memória do seu próprio dispositivo.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-icon">🚫</span>
+            <h4>Sem Servidor Externo</h4>
+            <p>Não possuímos servidores centrais de armazenamento de currículos. Suas informações nunca trafegam pela internet para servidores nossos ou de terceiros.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-icon">🔒</span>
+            <h4>Zero Cópia ou Venda</h4>
+            <p>Por não coletarmos nem centralizarmos dados na nuvem, é impossível copiarmos, vendermos ou distribuirmos seus dados para empresas de terceiros ou recrutadores sem a sua solicitação direta.</p>
+          </div>
+        </div>
       </section>
 
       <hr />
 
+      <!-- Seção 3: O que Oferecemos (Dicas, Templates e Exportação) -->
       <section>
-        <h2>3. Comunicações e Notificações</h2>
+        <h2>3. Dicas Profissionais, Templates e PDF</h2>
         <p>
-          O aplicativo pode agendar e enviar notificações locais no seu
-          dispositivo, como alertas diários de leitura ou provérbios.
-          Essas notificações são geradas pelo próprio aplicativo e não
-          dependem do envio de dados do seu dispositivo para servidores externos.
+          O iCurrículo foi projetado para auxiliar no seu desenvolvimento profissional através das seguintes funcionalidades:
         </p>
-      </section>
-
-      <hr />
-
-      <section>
-        <h2>4. Segurança dos Dados</h2>
-        <p>
-          Valorizamos a confiança que você deposita em nós ao fornecer suas
-          informações. Utilizamos credenciais seguras e tokens criptografados
-          para proteger o acesso à sua conta. No entanto, lembre-se de que
-          nenhum método de transmissão pela internet é 100% seguro.
-        </p>
-      </section>
-
-      <hr />
-
-      <section>
-        <h2>5. Alterações desta Política</h2>
-        <p>
-          O OLivro reserva-se o direito de modificar esta Política de
-          Privacidade a qualquer momento. Quaisquer alterações significativas
-          serão refletidas na data de "Vigência" no topo desta página.
-        </p>
-      </section>
-
-      <hr />
-
-      <section>
-        <h2>6. Contato</h2>
-        <p>
-          Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento
-          de seus dados pessoais, entre em contato conosco:
-        </p>
-        <ul class="contact-list">
-          <li><strong>E-mail:</strong> <a href="mailto:wmdigitaltechs@gmail.com">wmdigitaltechs@gmail.com</a></li>
-          <li><strong>GitHub:</strong> <a href="https://github.com/correiarangel" target="_blank" rel="noopener">github.com/correiarangel</a></li>
+        <ul>
+          <li><strong>Dicas e Orientações de Preenchimento:</strong> Sugestões de escrita para resumos profissionais, verbos de ação e estruturação de experiências contidas diretamente no aplicativo.</li>
+          <li><strong>Templates Prontos:</strong> Modelos visuais pré-configurados que organizam suas informações em layouts modernos, elegantes e legíveis.</li>
+          <li><strong>Geração Local de Arquivos PDF:</strong> A conversão das suas informações no documento final em PDF é realizada internamente pela engine do seu próprio smartphone. O arquivo PDF final é salvo no seu gerenciador de arquivos local e permanece sob seu total controle.</li>
         </ul>
       </section>
+
+      <hr />
+
+      <!-- Seção 4: Evolução Futura e Recursos com IA -->
+      <section>
+        <h2>4. Evolução Futura e Recursos de Inteligência Artificial (IA)</h2>
+        <p>
+          Trabalhamos continuamente para evoluir o iCurrículo e oferecer ferramentas cada vez mais robustas. No futuro, o aplicativo poderá integrar recursos assistidos por <strong>Inteligência Artificial (IA)</strong> para aprimoramento de resumos profissionais e sugestões de competências.
+        </p>
+
+        <div class="highlight-box clay">
+          <h3>🤖 Compromisso com Recursos Futuros de IA</h3>
+          <p>
+            Caso novas funcionalidades integradas com Inteligência Artificial venham a ser disponibilizadas em atualizações futuras:
+          </p>
+          <ul style="margin-top: 10px; margin-bottom: 0;">
+            <li>Elas serão estritamente <strong>opcionais e ativadas mediante seu consentimento expresso</strong>;</li>
+            <li>Qualquer comunicação necessária ocorrerá sob criptografia forte de ponta a ponta (TLS 1.3);</li>
+            <li>Seus dados pessoais <strong>NUNCA serão utilizados para treinamento de modelos públicos de IA</strong> de terceiros.</li>
+          </ul>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- Seção 5: Segurança e Isolamento dos Dados -->
+      <section>
+        <h2>5. Segurança e Isolamento dos Dados</h2>
+        <p>
+          A segurança dos seus dados é protegida pelas barreiras nativas de segurança do sistema operacional do seu celular:
+        </p>
+        <ul>
+          <li><strong>Isolamento no Dispositivo:</strong> As informações do seu currículo ficam mantidas na área segura do próprio sistema operacional, sem acesso não autorizado por outros aplicativos.</li>
+          <li><strong>Inexistência de Rastreamento:</strong> Não utilizamos ferramentas de rastreamento publicitário para ler ou analisar o conteúdo dos seus documentos.</li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <!-- Seção 6: Controle e Exclusão dos Dados (LGPD Art. 18) -->
+      <section>
+        <h2>6. Controle Total e Exclusão Instantânea dos Dados</h2>
+        <p>
+          Em estrita observância ao <strong>Artigo 18 da LGPD (Lei nº 13.709/2018)</strong>, você possui total soberania sobre o acesso, a alteração e a eliminação dos seus dados pessoais:
+        </p>
+
+        <div class="highlight-box">
+          <h3>⚡ Como Excluir ou Alterar Seus Dados Instantaneamente</h3>
+          <p style="margin-bottom: 8px;">
+            Como seus dados não são salvos em nenhum servidor remoto, você não precisa preencher formulários web ou aguardar prazos burocráticos de resposta. Você pode gerenciar seus dados diretamente no seu aparelho:
+          </p>
+          <ul>
+            <li><strong>Para Alterar/Editar:</strong> Basta abrir o iCurrículo e editar qualquer campo desejado a qualquer momento.</li>
+            <li><strong>Para Excluir Definitivamente:</strong> Você pode apagar os dados do aplicativo nas <em>Configurações do Android/iOS > Aplicativos > iCurrículo > Armazenamento > Limpar Dados</em>, ou simplesmente <strong>desinstalar o aplicativo</strong> do seu smartphone. Esta ação apaga permanentemente e instantaneamente 100% das suas informações.</li>
+          </ul>
+        </div>
+      </section>
+
+      <hr />
+
+      <!-- Seção 7: Alterações desta Política -->
+      <section>
+        <h2>7. Alterações nesta Política</h2>
+        <p>
+          Podemos atualizar esta Política de Privacidade periodicamente para refletir melhorias no aplicativo ou mudanças legislativas. Qualquer alteração relevante será indicada pela data de "Vigência" no topo desta página. Recomendamos a consulta periódica deste documento.
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- Seção 8: Contato do Encarregado (DPO) -->
+      <section>
+        <h2>8. Contato e Encarregado de Proteção de Dados</h2>
+        <p>
+          Se você tiver dúvidas, sugestões ou precisar de qualquer esclarecimento sobre a privacidade do <strong>iCurrículo</strong>, nossa equipe de suporte e encarregado de dados (DPO) está à disposição:
+        </p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon">📧</span>
+            <div class="contact-info">
+              <strong>E-mail de Suporte / DPO:</strong>
+              <a href="mailto:wmdigitaltechs@gmail.com">wmdigitaltechs@gmail.com</a>
+            </div>
+            <button class="copy-email-btn" onclick="copyToClipboard('wmdigitaltechs@gmail.com')">Copiar E-mail</button>
+          </li>
+          <li>
+            <span class="contact-icon">💻</span>
+            <div class="contact-info">
+              <strong>Desenvolvedor / Repositório:</strong>
+              <a href="https://github.com/correiarangel" target="_blank" rel="noopener noreferrer">github.com/correiarangel</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+
     </div>
 
+    <!-- Rodapé -->
     <footer>
-      <p>&copy; 2026 OLivro. Esta política é efetiva a partir de 31 de maio de 2026.</p>
+      <p>© 2026 <strong>iCurrículo</strong> — Todos os direitos reservados.</p>
+      <p>Desenvolvido com foco absoluto em privacidade, elegância e segurança do usuário.</p>
+      <p style="margin-top: 8px; font-size: 13px;">
+        <a href="mailto:wmdigitaltechs@gmail.com" style="color: var(--primary); text-decoration: none;">Contato de Suporte</a>
+      </p>
     </footer>
   </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">E-mail copiado para a área de transferência!</div>
+
+  <!-- Scripts para Alternador de Tema & Interatividade -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const themeText = document.getElementById('theme-text');
+      const htmlEl = document.documentElement;
+
+      // Check OS preference or saved theme
+      const savedTheme = localStorage.getItem('icurriculo_theme');
+      const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+      if (savedTheme) {
+        setTheme(savedTheme);
+      } else if (systemPrefersDark) {
+        setTheme('dark');
+      } else {
+        setTheme('light');
+      }
+
+      themeToggleBtn.addEventListener('click', function() {
+        const currentTheme = htmlEl.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        setTheme(newTheme);
+      });
+
+      function setTheme(theme) {
+        htmlEl.setAttribute('data-theme', theme);
+        localStorage.setItem('icurriculo_theme', theme);
+        if (theme === 'dark') {
+          themeIcon.textContent = '☀️';
+          themeText.textContent = 'Modo Claro';
+        } else {
+          themeIcon.textContent = '🌙';
+          themeText.textContent = 'Modo Escuro';
+        }
+      }
+    });
+
+    function copyToClipboard(text) {
+      navigator.clipboard.writeText(text).then(function() {
+        showToast("E-mail copiado para a área de transferência!");
+      }).catch(function() {
+        alert("E-mail para contato: " + text);
+      });
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('show');
+      setTimeout(function() {
+        toast.classList.remove('show');
+      }, 3000);
+    }
+  </script>
 
 </body>
 </html>
