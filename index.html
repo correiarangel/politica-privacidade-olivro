@@ -3,87 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidade — iCurrículo</title>
-  <meta name="description" content="Política de Privacidade oficial do iCurrículo. Saiba como seus dados são mantidos 100% seguros e armazenados exclusivamente no seu próprio dispositivo." />
-  
-  <!-- Open Graph / Social Media -->
+  <title>Política de Privacidade — OLivro</title>
+  <meta name="description" content="Política de Privacidade oficial do aplicativo OLivro: Bíblia e Estudos (br.com.devrangel.olivro). Sem cadastro, sem anúncios e armazenamento 100% local no dispositivo." />
+
+  <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Política de Privacidade — iCurrículo" />
-  <meta property="og:description" content="Sua privacidade é nossa prioridade absoluta. O iCurrículo armazena seus dados 100% localmente no seu dispositivo com máxima segurança." />
+  <meta property="og:title" content="Política de Privacidade — OLivro" />
+  <meta property="og:description" content="Política de Privacidade do OLivro (br.com.devrangel.olivro): offline-first, sem conta de usuário, sem anúncios e backup criptografado local opcional." />
   <meta property="og:locale" content="pt_BR" />
 
-  <!-- Google Fonts: Bitter & Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
   <style>
-    /* 
-      iCurrículo Web Design System — Identidade "Tinta & Papel"
-      Tokens extraídos diretamente do AppColors do Flutter:
-      Primary: #1F3D2E (Verde Tinta Profundo)
-      Primary Dark: #163224
-      Primary Light: #82BBA0 (Tinta Iluminado)
-      Secondary: #A2761F (Latão Premium)
-      Tertiary: #A8553A (Argila Quente)
-      Surface/BG: #F7F3EA (Papel Marfim)
-      Surface Dark: #181B19 (Papel Noturno)
-      Text: #221F1C (Grafite Escuro)
-      Text Light: #524C46 (Grafite Médio)
-      Border: #D8D1C7 (Linhas Suaves)
+    /*
+      OLivro Web Design System — Identidade "Azul Profundo & Ouro Antigo"
+      Primary: #002366 (Azul Profundo)
+      Secondary: #CFB53B (Ouro Antigo)
     */
-
     :root {
-      --primary:           #1F3D2E;
-      --primary-dark:      #163224;
-      --primary-light:     #82BBA0;
-      --primary-container: #D6E8DE;
-      --secondary:         #A2761F;
-      --secondary-light:   #F6E8C3;
-      --tertiary:          #A8553A;
-      --tertiary-light:    #FCDED5;
-      
-      --bg:                #F7F3EA;
+      --primary:           #002366;
+      --primary-dark:      #001744;
+      --primary-light:     #1A428A;
+      --primary-container: #E8EEF7;
+      --secondary:         #CFB53B;
+      --secondary-dark:    #9A8320;
+      --secondary-light:   #FAF4DC;
+
+      --bg:                #F6F7FA;
       --card-bg:           #FFFFFF;
-      --text:              #221F1C;
-      --text-light:        #524C46;
-      --border:            #D8D1C7;
-      --border-subtle:     #E8E2D7;
-      --shadow:            0 10px 30px rgba(31, 61, 46, 0.07);
-      --glass-bg:          rgba(247, 243, 234, 0.85);
-      --glass-border:      rgba(31, 61, 46, 0.15);
+      --text:              #1C2331;
+      --text-light:        #4E586B;
+      --border:            #D9DFEA;
+      --border-subtle:     #EAEEF5;
+      --shadow:            0 10px 30px rgba(0, 35, 102, 0.08);
+      --glass-bg:          rgba(246, 247, 250, 0.92);
+      --glass-border:      rgba(0, 35, 102, 0.12);
       --radius:            16px;
       --radius-sm:         10px;
-
-      /* Fibonacci Spacing */
-      --sp-xs:   4px;
-      --sp-sm:   8px;
-      --sp-md:   13px;
-      --sp-lg:   21px;
-      --sp-xl:   34px;
-      --sp-xxl:  55px;
-      --sp-huge: 89px;
     }
 
     [data-theme="dark"] {
-      --primary:           #82BBA0;
-      --primary-dark:      #1F3D2E;
-      --primary-light:     #A3D4BD;
-      --primary-container: #1A3428;
-      --secondary:         #E1B964;
-      --secondary-light:   #4D380C;
-      --tertiary:          #E89278;
-      --tertiary-light:    #4A180C;
+      --primary:           #CFB53B;
+      --primary-dark:      #002366;
+      --primary-light:     #E5D06E;
+      --primary-container: #18233A;
+      --secondary:         #CFB53B;
+      --secondary-dark:    #E5D06E;
+      --secondary-light:   #2D2712;
 
-      --bg:                #181B19;
-      --card-bg:           #212623;
-      --text:              #F7F3EA;
-      --text-light:        #B5AEA6;
-      --border:            #363C38;
-      --border-subtle:     #2B312D;
+      --bg:                #0E1420;
+      --card-bg:           #151E30;
+      --text:              #F2F4F8;
+      --text-light:        #B7C0D1;
+      --border:            #29344B;
+      --border-subtle:     #202A3D;
       --shadow:            0 10px 35px rgba(0, 0, 0, 0.45);
-      --glass-bg:          rgba(24, 27, 25, 0.85);
-      --glass-border:      rgba(130, 187, 160, 0.2);
+      --glass-bg:          rgba(14, 20, 32, 0.92);
+      --glass-border:      rgba(207, 181, 59, 0.22);
     }
 
     * {
@@ -93,27 +67,25 @@
     }
 
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.68;
+      line-height: 1.7;
       font-size: 16px;
       -webkit-font-smoothing: antialiased;
-      transition: background-color 0.3s ease, color 0.3s ease;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    /* Top Bar Decorative Gradient (Tinta, Latão e Argila) */
     .top-bar {
       height: 6px;
       width: 100%;
-      background: linear-gradient(to right, #1F3D2E 0%, #A2761F 50%, #A8553A 100%);
+      background: linear-gradient(to right, #002366 0%, #CFB53B 55%, #002366 100%);
       position: fixed;
       top: 0;
       left: 0;
       z-index: 100;
     }
 
-    /* Header Nav & Theme Switcher */
     .top-nav {
       position: fixed;
       top: 6px;
@@ -124,7 +96,7 @@
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--glass-border);
       z-index: 90;
-      padding: var(--sp-md) var(--sp-lg);
+      padding: 12px 20px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -133,647 +105,578 @@
     .nav-brand {
       display: flex;
       align-items: center;
-      gap: var(--sp-sm);
+      gap: 10px;
       text-decoration: none;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 1.05rem;
     }
 
     .nav-logo-icon {
       width: 34px;
       height: 34px;
-      background: var(--primary);
-      color: #FFFFFF;
+      background: #002366;
+      color: #CFB53B;
+      border: 1.5px solid #CFB53B;
       border-radius: 8px;
-      display: flex;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-family: 'Bitter', serif;
-      font-weight: 900;
-      font-size: 18px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-    }
-
-    .nav-brand-text {
-      font-family: 'Bitter', serif;
-      font-size: 20px;
+      font-family: Georgia, "Times New Roman", serif;
       font-weight: 700;
-      color: var(--text);
-      letter-spacing: -0.5px;
+      font-size: 1.05rem;
     }
 
-    .nav-brand-text span {
-      color: var(--secondary);
-    }
-
-    .theme-toggle-btn {
+    .theme-btn {
       background: var(--card-bg);
-      border: 1px solid var(--border);
       color: var(--text);
-      padding: 8px 14px;
-      border-radius: 20px;
-      font-size: 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.875rem;
       font-weight: 600;
       cursor: pointer;
-      display: flex;
+      display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: all 0.2s ease;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
     }
 
-    .theme-toggle-btn:hover {
-      border-color: var(--primary);
-      transform: translateY(-1px);
+    .theme-btn:hover {
+      border-color: var(--secondary);
     }
 
-    /* Main Container */
     .container {
-      max-width: 840px;
-      margin: 110px auto var(--sp-huge) auto;
-      padding: 0 var(--sp-lg);
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 96px 20px 56px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--secondary-light);
+      color: var(--secondary-dark);
+      border: 1px solid var(--secondary);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.9rem, 4vw, 2.5rem);
+      color: var(--primary);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .hero-subtitle {
+      color: var(--text-light);
+      font-size: 1.05rem;
+      max-width: 680px;
+      margin: 0 auto 14px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 20px;
+      font-size: 0.875rem;
+      color: var(--text-light);
     }
 
     .card {
-      background-color: var(--card-bg);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
       box-shadow: var(--shadow);
-      padding: var(--sp-xxl);
-      border: 1px solid var(--border);
-      transition: background-color 0.3s ease, border-color 0.3s ease;
+      padding: clamp(22px, 4vw, 40px);
     }
 
-    header {
-      margin-bottom: var(--sp-xxl);
-      text-align: center;
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 28px;
     }
 
-    .brand-hero {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: var(--sp-md);
-      margin-bottom: var(--sp-md);
-    }
-
-    .brand-icon-large {
-      width: 56px;
-      height: 56px;
-      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 28px;
-      box-shadow: 0 6px 16px rgba(31, 61, 46, 0.25);
-    }
-
-    .brand-hero-title {
-      font-family: 'Bitter', serif;
-      font-weight: 900;
-      font-size: 40px;
-      color: var(--text);
-      letter-spacing: -1.2px;
-    }
-
-    .brand-hero-title span {
-      color: var(--secondary);
-    }
-
-    h1 {
-      font-family: 'Bitter', serif;
-      font-size: 34px;
-      font-weight: 700;
-      color: var(--text);
-      line-height: 1.25;
-      margin-bottom: var(--sp-md);
-    }
-
-    .meta {
-      font-size: 14px;
-      color: var(--text-light);
-      font-weight: 500;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: var(--sp-md);
-      margin-bottom: var(--sp-xl);
-      flex-wrap: wrap;
-    }
-
-    .meta b { color: var(--primary); }
-
-    .badge {
+    .summary-item {
       background: var(--primary-container);
-      color: var(--primary-dark);
-      padding: 3px 12px;
-      border-radius: 20px;
-      font-size: 13px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px;
     }
 
-    [data-theme="dark"] .badge {
-      background: rgba(130, 187, 160, 0.2);
-      color: #82BBA0;
-    }
-
-    hr {
-      border: 0;
-      border-top: 1px solid var(--border-subtle);
-      margin: var(--sp-xl) 0;
-    }
-
-    h2 {
-      font-family: 'Bitter', serif;
-      font-size: 24px;
-      font-weight: 700;
+    .summary-item strong {
+      display: block;
       color: var(--primary);
-      margin-top: var(--sp-xl);
-      margin-bottom: var(--sp-md);
-      display: flex;
-      align-items: center;
-      gap: var(--sp-sm);
+      font-size: 0.92rem;
+      margin-bottom: 4px;
     }
 
-    h2::before {
-      content: '';
-      display: inline-block;
-      width: 5px;
-      height: 24px;
-      background: var(--secondary);
-      border-radius: 3px;
-      flex-shrink: 0;
+    .summary-item span {
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+
+    section {
+      margin-bottom: 26px;
+    }
+
+    section h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.32rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+      padding-left: 12px;
+      border-left: 4px solid var(--secondary);
     }
 
     p {
-      margin-bottom: var(--sp-lg);
+      margin-bottom: 12px;
       color: var(--text);
     }
 
-    ul, ol {
-      margin-bottom: var(--sp-lg);
-      padding-left: var(--sp-xl);
+    ul {
+      margin: 8px 0 14px 22px;
     }
 
     li {
-      margin-bottom: var(--sp-sm);
-    }
-
-    strong {
+      margin-bottom: 7px;
       color: var(--text);
     }
 
-    /* Modern Highlight Cards */
-    .highlight-box {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--primary);
-      border-radius: var(--radius-sm);
-      padding: var(--sp-lg);
-      margin: var(--sp-xl) 0;
-      transition: all 0.2s ease;
-    }
-
-    .highlight-box.gold {
-      border-left-color: var(--secondary);
-      background: linear-gradient(135deg, var(--bg) 0%, var(--secondary-light) 250%);
-    }
-
-    .highlight-box.clay {
-      border-left-color: var(--tertiary);
-    }
-
-    .highlight-box h3 {
-      font-family: 'Bitter', serif;
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--primary-container);
       color: var(--primary);
-      font-size: 20px;
-      margin-bottom: var(--sp-sm);
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      padding: 1px 6px;
+      border-radius: 5px;
     }
 
-    .highlight-box p:last-child {
-      margin-bottom: 0;
+    .highlight-box {
+      background: var(--secondary-light);
+      border-left: 4px solid var(--secondary);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.95rem;
     }
 
-    /* Grid Feature Highlights */
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: var(--sp-md);
-      margin: var(--sp-xl) 0;
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 14px;
+      font-size: 0.93rem;
     }
 
-    .feature-card {
-      background: var(--bg);
+    .perm-table th,
+    .perm-table td {
       border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: var(--sp-lg);
+      padding: 10px 12px;
       text-align: left;
+      vertical-align: top;
     }
 
-    .feature-icon {
-      font-size: 28px;
-      margin-bottom: var(--sp-sm);
-      display: inline-block;
+    .perm-table th {
+      background: var(--primary-container);
+      color: var(--primary);
+      font-weight: 700;
     }
 
-    .feature-card h4 {
-      font-family: 'Bitter', serif;
-      font-size: 18px;
-      color: var(--text);
-      margin-bottom: var(--sp-xs);
+    hr {
+      border: none;
+      border-top: 1px solid var(--border-subtle);
+      margin: 24px 0;
     }
 
-    .feature-card p {
-      font-size: 14px;
-      color: var(--text-light);
-      margin-bottom: 0;
-    }
-
-    /* Contact Block */
     .contact-list {
       list-style: none;
-      padding-left: 0;
+      margin-left: 0;
+      display: grid;
+      gap: 12px;
     }
 
     .contact-list li {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: var(--sp-md);
-      margin-bottom: var(--sp-md);
-      padding: var(--sp-md) var(--sp-lg);
-      background: var(--bg);
-      border-radius: var(--radius-sm);
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--primary-container);
       border: 1px solid var(--border);
-    }
-
-    .contact-icon {
-      font-size: 24px;
-      flex-shrink: 0;
-    }
-
-    .contact-info strong {
-      display: block;
-      font-size: 15px;
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
     }
 
     .contact-info a {
       color: var(--primary);
-      text-decoration: none;
       font-weight: 600;
-      transition: color 0.2s ease;
+      text-decoration: none;
     }
 
     .contact-info a:hover {
-      color: var(--secondary);
       text-decoration: underline;
     }
 
     .copy-email-btn {
-      margin-left: auto;
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      color: var(--text-light);
+      background: #002366;
+      color: #FFFFFF;
+      border: 1px solid #CFB53B;
+      border-radius: 8px;
       padding: 6px 12px;
-      border-radius: 6px;
-      font-size: 12px;
+      font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.2s ease;
     }
 
     .copy-email-btn:hover {
-      background: var(--primary);
-      color: #FFFFFF;
-      border-color: var(--primary);
+      opacity: 0.92;
     }
 
     footer {
       text-align: center;
-      margin-top: var(--sp-xl);
+      margin-top: 28px;
+      font-size: 0.875rem;
       color: var(--text-light);
-      font-size: 14px;
-      padding-bottom: var(--sp-xxl);
-      line-height: 1.8;
     }
 
-    footer strong {
+    footer a {
       color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
     }
 
-    /* Toast Notification */
     .toast {
       position: fixed;
       bottom: 24px;
       left: 50%;
-      transform: translateX(-50%) translateY(100px);
-      background: var(--primary-dark);
+      transform: translateX(-50%);
+      background: #002366;
       color: #FFFFFF;
-      padding: 12px 24px;
-      border-radius: 30px;
-      font-size: 14px;
+      border: 1px solid #CFB53B;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.9rem;
       font-weight: 600;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
       opacity: 0;
-      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-      z-index: 200;
       pointer-events: none;
+      transition: opacity 0.25s ease;
+      z-index: 200;
     }
 
     .toast.show {
-      transform: translateX(-50%) translateY(0);
       opacity: 1;
     }
 
-    /* Responsividade Premium */
-    @media (max-width: 650px) {
-      .container {
-        margin-top: 90px;
-        padding: 0 var(--sp-sm);
-      }
-
-      .card {
-        padding: var(--sp-lg) var(--sp-md);
-      }
-
-      .brand-hero-title {
-        font-size: 30px;
-      }
-
-      h1 {
-        font-size: 24px;
-      }
-
-      h2 {
-        font-size: 20px;
-      }
-
-      .meta {
-        flex-direction: column;
-        gap: var(--sp-xs);
-      }
-
-      .contact-list li {
-        flex-wrap: wrap;
-      }
-
-      .copy-email-btn {
-        margin-left: 0;
-        width: 100%;
-        text-align: center;
-        margin-top: 6px;
+    @media (max-width: 600px) {
+      .perm-table {
+        display: block;
+        overflow-x: auto;
       }
     }
   </style>
 </head>
 <body>
-
-  <!-- Barra Decorativa Superior -->
   <div class="top-bar"></div>
 
-  <!-- Navegação Fixa com Logo e Theme Switcher -->
-  <nav class="top-nav">
-    <a href="#" class="nav-brand">
-      <div class="nav-logo-icon">iC</div>
-      <div class="nav-brand-text">i<span>Currículo</span></div>
+  <header class="top-nav">
+    <a class="nav-brand" href="#topo">
+      <span class="nav-logo-icon" aria-hidden="true">O</span>
+      <span>OLivro</span>
     </a>
-    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar Tema">
-      <span id="theme-icon">🌙</span>
+    <button id="theme-toggle" class="theme-btn" type="button" aria-label="Alternar tema claro ou escuro">
+      <span id="theme-icon" aria-hidden="true">🌙</span>
       <span id="theme-text">Modo Escuro</span>
     </button>
-  </nav>
+  </header>
 
-  <!-- Container Principal -->
-  <div class="container">
+  <main id="topo" class="container">
+    <div class="hero">
+      <span class="badge">Versão 2.0 · Vigência: 25 de dezembro de 2026</span>
+      <h1>Política de Privacidade — OLivro</h1>
+      <p class="hero-subtitle">
+        Transparência total sobre como o aplicativo <strong>OLivro: Bíblia e Estudos</strong>
+        (<code>br.com.devrangel.olivro</code>) respeita e protege a sua privacidade.
+      </p>
+      <div class="meta-strip">
+        <span><strong>Desenvolvedor:</strong> Marcos Rangel / DevRangel</span>
+        <span><strong>Contato:</strong> <a href="mailto:wmdigitaltechs@gmail.com">wmdigitaltechs@gmail.com</a></span>
+      </div>
+    </div>
+
     <div class="card">
-      
-      <!-- Cabeçalho Institucional -->
-      <header>
-        <div class="brand-hero">
-          <div class="brand-icon-large">📄</div>
-          <div class="brand-hero-title">i<span>Currículo</span></div>
+      <div class="summary-grid" aria-label="Resumo rápido de privacidade">
+        <div class="summary-item">
+          <strong>Sem Cadastro</strong>
+          <span>Não exige login, e-mail, telefone ou dados pessoais.</span>
         </div>
-        <h1>Política de Privacidade & Proteção de Dados</h1>
-        <div class="meta">
-          <span class="badge">🔒 100% Armazenamento Local</span>
-          <span class="badge">🛡️ LGPD Compliant</span>
-          <span>Versão <b>1.0</b></span>
-          <span>•</span>
-          <span>Vigência: <b>16 de Agosto de 2026</b></span>
+        <div class="summary-item">
+          <strong>100% Local-First</strong>
+          <span>Favoritos, notas e preferências ficam apenas no seu aparelho.</span>
         </div>
-      </header>
-
-      <!-- Destaque Inicial: Compromisso Local-First -->
-      <div class="highlight-box gold">
-        <h3>🛡️ Privacidade em Primeiro Lugar (Local-First)</h3>
-        <p>
-          O <strong>iCurrículo</strong> foi desenvolvido sob o princípio do <em>Privacidade por Design</em>. 
-          Todas as suas informações profissionais, dados pessoais e imagens preenchidos no aplicativo são 
-          <strong>armazenados exclusivamente na memória local do seu smartphone</strong>. Não copiamos, 
-          não enviamos para servidores externos e não comercializamos nenhum dado dos nossos usuários.
-        </p>
+        <div class="summary-item">
+          <strong>Zero Anúncios</strong>
+          <span>Gratuito, sem AdMob, rastreadores ou venda de dados.</span>
+        </div>
+        <div class="summary-item">
+          <strong>Backup Seguro</strong>
+          <span>Exportação local opcional protegida por criptografia AES-256.</span>
+        </div>
       </div>
 
-      <!-- Seção 1: Considerações Gerais -->
-      <section>
-        <h2>1. Considerações Gerais</h2>
+      <section id="identificacao">
+        <h2>1. Identificação do Aplicativo e Controlador</h2>
         <p>
-          Esta Política de Privacidade descreve o compromisso do <strong>iCurrículo</strong> em proteger e respeitar a sua privacidade. 
-          Nosso objetivo é oferecer uma ferramenta elegante, ágil e intuitiva para que você possa criar, formatar e exportar currículos profissionais de alto impacto com facilidade e total segurança.
-        </p>
-        <p>
-          O iCurrículo atua em integral conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)</strong> 
-          e com as diretrizes internacionais de proteção de dados e privacidade em dispositivos móveis.
-        </p>
-      </section>
-
-      <hr />
-
-      <!-- Seção 2: Armazenamento e Ausência de Servidores Centrais -->
-      <section>
-        <h2>2. Armazenamento de Dados 100% Interno</h2>
-        <p>
-          Diferente de plataformas baseadas na nuvem que exigem a criação de contas ou transmitem seus dados para a internet, o <strong>iCurrículo opera de forma autônoma no seu próprio dispositivo</strong>:
-        </p>
-        
-        <div class="features-grid">
-          <div class="feature-card">
-            <span class="feature-icon">📱</span>
-            <h4>Armazenamento no Próprio Aparelho</h4>
-            <p>Seus dados cadastrais e profissionais (como nome, contato, histórico, formação e foto) são salvos de forma privada exclusivamente na memória do seu próprio dispositivo.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="feature-icon">🚫</span>
-            <h4>Sem Servidor Externo</h4>
-            <p>Não possuímos servidores centrais de armazenamento de currículos. Suas informações nunca trafegam pela internet para servidores nossos ou de terceiros.</p>
-          </div>
-
-          <div class="feature-card">
-            <span class="feature-icon">🔒</span>
-            <h4>Zero Cópia ou Venda</h4>
-            <p>Por não coletarmos nem centralizarmos dados na nuvem, é impossível copiarmos, vendermos ou distribuirmos seus dados para empresas de terceiros ou recrutadores sem a sua solicitação direta.</p>
-          </div>
-        </div>
-      </section>
-
-      <hr />
-
-      <!-- Seção 3: O que Oferecemos (Dicas, Templates e Exportação) -->
-      <section>
-        <h2>3. Dicas Profissionais, Templates e PDF</h2>
-        <p>
-          O iCurrículo foi projetado para auxiliar no seu desenvolvimento profissional através das seguintes funcionalidades:
+          Esta Política de Privacidade aplica-se ao aplicativo móvel <strong>OLivro</strong>
+          (<strong>OLivro: Bíblia e Estudos</strong>), pacote Android
+          <code>br.com.devrangel.olivro</code>, desenvolvido e mantido por
+          <strong>Marcos Rangel / DevRangel</strong>.
         </p>
         <ul>
-          <li><strong>Dicas e Orientações de Preenchimento:</strong> Sugestões de escrita para resumos profissionais, verbos de ação e estruturação de experiências contidas diretamente no aplicativo.</li>
-          <li><strong>Templates Prontos:</strong> Modelos visuais pré-configurados que organizam suas informações em layouts modernos, elegantes e legíveis.</li>
-          <li><strong>Geração Local de Arquivos PDF:</strong> A conversão das suas informações no documento final em PDF é realizada internamente pela engine do seu próprio smartphone. O arquivo PDF final é salvo no seu gerenciador de arquivos local e permanece sob seu total controle.</li>
+          <li><strong>Aplicativo:</strong> OLivro: Bíblia e Estudos</li>
+          <li><strong>Pacote Android:</strong> <code>br.com.devrangel.olivro</code></li>
+          <li><strong>Desenvolvedor / Controlador:</strong> Marcos Rangel / DevRangel</li>
+          <li><strong>E-mail oficial de suporte e privacidade:</strong> <a href="mailto:wmdigitaltechs@gmail.com">wmdigitaltechs@gmail.com</a></li>
+          <li><strong>Repositório / Perfil oficial:</strong> <a href="https://github.com/correiarangel" target="_blank" rel="noopener noreferrer">https://github.com/correiarangel</a></li>
         </ul>
       </section>
 
       <hr />
 
-      <!-- Seção 4: Evolução Futura e Recursos com IA -->
-      <section>
-        <h2>4. Evolução Futura e Recursos de Inteligência Artificial (IA)</h2>
+      <section id="sem-conta">
+        <h2>2. Ausência de Conta de Usuário e Coleta de Dados Pessoais</h2>
         <p>
-          Trabalhamos continuamente para evoluir o iCurrículo e oferecer ferramentas cada vez mais robustas. No futuro, o aplicativo poderá integrar recursos assistidos por <strong>Inteligência Artificial (IA)</strong> para aprimoramento de resumos profissionais e sugestões de competências.
+          O <strong>OLivro</strong> <strong>NÃO</strong> cria nem exige conta pessoal de usuário,
+          <strong>NÃO</strong> possui login de pessoa física e <strong>NÃO</strong> coleta nome,
+          e-mail, telefone, CPF, localização, lista de contatos ou qualquer dado de identificação pessoal.
         </p>
-
-        <div class="highlight-box clay">
-          <h3>🤖 Compromisso com Recursos Futuros de IA</h3>
-          <p>
-            Caso novas funcionalidades integradas com Inteligência Artificial venham a ser disponibilizadas em atualizações futuras:
-          </p>
-          <ul style="margin-top: 10px; margin-bottom: 0;">
-            <li>Elas serão estritamente <strong>opcionais e ativadas mediante seu consentimento expresso</strong>;</li>
-            <li>Qualquer comunicação necessária ocorrerá sob criptografia forte de ponta a ponta (TLS 1.3);</li>
-            <li>Seus dados pessoais <strong>NUNCA serão utilizados para treinamento de modelos públicos de IA</strong> de terceiros.</li>
-          </ul>
-        </div>
-      </section>
-
-      <hr />
-
-      <!-- Seção 5: Segurança e Isolamento dos Dados -->
-      <section>
-        <h2>5. Segurança e Isolamento dos Dados</h2>
-        <p>
-          A segurança dos seus dados é protegida pelas barreiras nativas de segurança do sistema operacional do seu celular:
-        </p>
-        <ul>
-          <li><strong>Isolamento no Dispositivo:</strong> As informações do seu currículo ficam mantidas na área segura do próprio sistema operacional, sem acesso não autorizado por outros aplicativos.</li>
-          <li><strong>Inexistência de Rastreamento:</strong> Não utilizamos ferramentas de rastreamento publicitário para ler ou analisar o conteúdo dos seus documentos.</li>
-        </ul>
-      </section>
-
-      <hr />
-
-      <!-- Seção 6: Controle e Exclusão dos Dados (LGPD Art. 18) -->
-      <section>
-        <h2>6. Controle Total e Exclusão Instantânea dos Dados</h2>
-        <p>
-          Em estrita observância ao <strong>Artigo 18 da LGPD (Lei nº 13.709/2018)</strong>, você possui total soberania sobre o acesso, a alteração e a eliminação dos seus dados pessoais:
-        </p>
-
         <div class="highlight-box">
-          <h3>⚡ Como Excluir ou Alterar Seus Dados Instantaneamente</h3>
-          <p style="margin-bottom: 8px;">
-            Como seus dados não são salvos em nenhum servidor remoto, você não precisa preencher formulários web ou aguardar prazos burocráticos de resposta. Você pode gerenciar seus dados diretamente no seu aparelho:
-          </p>
-          <ul>
-            <li><strong>Para Alterar/Editar:</strong> Basta abrir o iCurrículo e editar qualquer campo desejado a qualquer momento.</li>
-            <li><strong>Para Excluir Definitivamente:</strong> Você pode apagar os dados do aplicativo nas <em>Configurações do Android/iOS > Aplicativos > iCurrículo > Armazenamento > Limpar Dados</em>, ou simplesmente <strong>desinstalar o aplicativo</strong> do seu smartphone. Esta ação apaga permanentemente e instantaneamente 100% das suas informações.</li>
-          </ul>
+          Todas as funcionalidades do aplicativo estão disponíveis imediatamente sem cadastro.
+          Por não existir conta de usuário em servidor remoto, não há perfil pessoal armazenado fora do seu dispositivo.
         </div>
       </section>
 
       <hr />
 
-      <!-- Seção 7: Alterações desta Política -->
-      <section>
-        <h2>7. Alterações nesta Política</h2>
+      <section id="comunicacao-bff">
+        <h2>3. Comunicação com Servidor (BFF) Criptografada (HTTPS)</h2>
         <p>
-          Podemos atualizar esta Política de Privacidade periodicamente para refletir melhorias no aplicativo ou mudanças legislativas. Qualquer alteração relevante será indicada pela data de "Vigência" no topo desta página. Recomendamos a consulta periódica deste documento.
+          Apenas para consultar livros, capítulos e versículos bíblicos públicos, o aplicativo
+          comunica-se via protocolo criptografado <strong>HTTPS/TLS</strong> com o servidor BFF
+          (<code>BibliaDigital.BFF</code>).
+        </p>
+        <p>
+          A autenticação JWT/Refresh Token utilizada nessa comunicação é
+          <strong>exclusivamente técnica app-to-server</strong>: identifica apenas a aplicação por
+          meio de credenciais técnicas (<code>appName</code> / <code>apiKey</code>) e armazena os
+          tokens técnicos localmente no Keystore seguro do Android via
+          <code>flutter_secure_storage</code>, sem qualquer vínculo com identidade pessoal do usuário.
         </p>
       </section>
 
       <hr />
 
-      <!-- Seção 8: Contato do Encarregado (DPO) -->
-      <section>
-        <h2>8. Contato e Encarregado de Proteção de Dados</h2>
+      <section id="dados-locais">
+        <h2>4. Dados Armazenados Localmente no Dispositivo (Offline-First)</h2>
         <p>
-          Se você tiver dúvidas, sugestões ou precisar de qualquer esclarecimento sobre a privacidade do <strong>iCurrículo</strong>, nossa equipe de suporte e encarregado de dados (DPO) está à disposição:
+          Todos os dados de uso e personalização do <strong>OLivro</strong> permanecem armazenados
+          exclusivamente na memória local do seu próprio dispositivo:
         </p>
+        <ul>
+          <li><strong>Banco de dados local SQLite (<code>Drift</code> — <code>app_database</code>):</strong> cache local de versículos já lidos, versículos e capítulos favoritos, progresso de trilhas e anotações pessoais curtas do Guia de Estudos.</li>
+          <li><strong>Preferências locais (<code>SharedPreferences</code>):</strong> marcador de página atual, preferências de tema (Claro, Sépia, Escuro), tamanho de fonte e configuração de lembrete diário de leitura.</li>
+          <li><strong>Bloqueio de backup automático em nuvem:</strong> no <code>AndroidManifest.xml</code>, o backup automático do sistema está explicitamente desativado (<code>android:allowBackup="false"</code> e <code>android:fullBackupContent="false"</code>), impedindo o envio involuntário de dados locais para servidores externos.</li>
+        </ul>
+      </section>
 
+      <hr />
+
+      <section id="backup-criptografado">
+        <h2>5. Backup Criptografado Local (Opcional e sob Controle do Usuário)</h2>
+        <p>
+          Por ação própria e explícita, o usuário pode exportar ou importar seus favoritos,
+          marcador, lembretes, tema e progresso/notas do Guia de Estudos em um arquivo de backup
+          criptografado localmente com uma senha definida pelo próprio usuário.
+        </p>
+        <ul>
+          <li><strong>Padrão criptográfico:</strong> derivação de chave via <strong>PBKDF2-HMAC-SHA256</strong> (50.000 iterações), criptografia <strong>AES-256</strong> e verificação de integridade <strong>HMAC-SHA256</strong>.</li>
+          <li><strong>Controle exclusivo:</strong> o desenvolvedor não recebe cópia do arquivo de backup nem da senha escolhida pelo usuário.</li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <section id="audio-tts">
+        <h2>6. Áudio e Leitura em Voz Alta (TTS)</h2>
+        <p>
+          O recurso de leitura em voz alta utiliza exclusivamente o mecanismo nativo de síntese de
+          voz (<em>Text-to-Speech</em>) do próprio sistema Android no dispositivo. Nenhum áudio ou
+          comando de voz é gravado ou enviado para servidores do desenvolvedor.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="anuncios-telemetria">
+        <h2>7. Anúncios, Rastreamento e Diagnóstico de Falhas</h2>
+        <ul>
+          <li><strong>Zero anúncios e zero rastreadores comerciais:</strong> o aplicativo é gratuito, não exibe anúncios e não utiliza SDKs de publicidade (como AdMob), analytics comportamental ou venda/compartilhamento de dados com terceiros.</li>
+          <li><strong>Diagnóstico de falhas:</strong> embora o pacote <code>sentry_flutter</code> conste nas dependências técnicas do projeto, <strong>nenhum DSN ou coleta remota de telemetria/crash logs está ativo</strong> nas versões publicadas (o app inicializa diretamente sem envio de telemetria a terceiros). Caso diagnósticos anônimos venham a ser habilitados futuramente, esta política será previamente atualizada.</li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <section id="permissoes">
+        <h2>8. Permissões do Android e Finalidades Estritas</h2>
+        <p>
+          O <strong>OLivro</strong> solicita apenas as permissões estritamente necessárias no
+          <code>AndroidManifest.xml</code> para o funcionamento de seus recursos locais e de consulta
+          de textos bíblicos:
+        </p>
+        <table class="perm-table">
+          <thead>
+            <tr>
+              <th>Permissão</th>
+              <th>Finalidade Estrita</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>INTERNET</code></td>
+              <td>Consultar textos bíblicos (livros, capítulos e versículos) via HTTPS.</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Exibir lembretes locais diários de leitura configurados opcionalmente pelo usuário.</td>
+            </tr>
+            <tr>
+              <td><code>SCHEDULE_EXACT_ALARM</code> e <code>RECEIVE_BOOT_COMPLETED</code></td>
+              <td>Manter e reagendar localmente os lembretes de leitura no horário escolhido pelo usuário mesmo após reinicialização do aparelho.</td>
+            </tr>
+            <tr>
+              <td><code>VIBRATE</code></td>
+              <td>Oferecer feedback tátil sutil em notificações e interações locais.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          <strong>Permissões não solicitadas:</strong> o aplicativo <strong>não</strong> solicita
+          acesso a fotos, vídeos ou áudio (permissões <code>READ_MEDIA_*</code> explicitamente
+          removidas), câmera, microfone, contatos ou localização. Para importar ou exportar o arquivo
+          de backup criptografado, utiliza apenas o seletor nativo do sistema operacional sob ação
+          direta do usuário.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="retencao-exclusao">
+        <h2>9. Retenção e Exclusão Total dos Dados pelo Usuário</h2>
+        <p>
+          Como todos os dados de uso ficam exclusivamente no aparelho do usuário, eles permanecem
+          retidos apenas enquanto o aplicativo estiver instalado. Você pode excluir
+          <strong>100% dos dados instantaneamente</strong> a qualquer momento:
+        </p>
+        <ul>
+          <li>Removendo itens individualmente dentro do próprio aplicativo;</li>
+          <li>Acessando <em>Configurações do Android → Aplicativos → OLivro → Armazenamento → Limpar dados</em>; ou</li>
+          <li>Desinstalando o aplicativo do dispositivo.</li>
+        </ul>
+        <p>
+          Como não existe cadastro ou armazenamento de dados pessoais em servidor remoto, não há
+          dados pessoais em nuvem a solicitar exclusão.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="privacidade-infantil">
+        <h2>10. Privacidade Infantil</h2>
+        <p>
+          O <strong>OLivro</strong> exibe conteúdo bíblico e educativo de classificação livre e não
+          coleta dados pessoais de crianças, adolescentes ou adultos.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="lgpd">
+        <h2>11. Direitos do Titular (LGPD — Lei nº 13.709/2018)</h2>
+        <p>
+          Em conformidade com o art. 18 da Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº
+          13.709/2018), você tem assegurados os direitos de confirmação, acesso, correção,
+          anonimização, bloqueio ou eliminação, portabilidade e informação sobre compartilhamento de
+          dados.
+        </p>
+        <p>
+          Como o <strong>OLivro</strong> opera no modelo <em>offline-first</em> sem coleta de dados
+          pessoais em servidor, você exerce esses direitos diretamente no seu próprio dispositivo
+          (editando, exportando backup criptografado ou limpando/desinstalando o app). Para qualquer
+          dúvida ou solicitação formal, utilize o canal de contato do Controlador/Encarregado abaixo.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="contato">
+        <h2>12. Alterações desta Política e Contato</h2>
+        <p>
+          Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias
+          no aplicativo ou alterações legais. A versão vigente e a data de vigência estarão sempre
+          indicadas no topo desta página.
+        </p>
         <ul class="contact-list">
           <li>
-            <span class="contact-icon">📧</span>
             <div class="contact-info">
-              <strong>E-mail de Suporte / DPO:</strong>
+              <strong>E-mail de Suporte e Encarregado (DPO):</strong><br />
               <a href="mailto:wmdigitaltechs@gmail.com">wmdigitaltechs@gmail.com</a>
             </div>
-            <button class="copy-email-btn" onclick="copyToClipboard('wmdigitaltechs@gmail.com')">Copiar E-mail</button>
+            <button class="copy-email-btn" type="button" onclick="copyToClipboard('wmdigitaltechs@gmail.com')">Copiar E-mail</button>
           </li>
           <li>
-            <span class="contact-icon">💻</span>
             <div class="contact-info">
-              <strong>Desenvolvedor / Repositório:</strong>
+              <strong>Desenvolvedor / GitHub:</strong><br />
               <a href="https://github.com/correiarangel" target="_blank" rel="noopener noreferrer">github.com/correiarangel</a>
             </div>
           </li>
         </ul>
       </section>
-
     </div>
 
-    <!-- Rodapé -->
     <footer>
-      <p>© 2026 <strong>iCurrículo</strong> — Todos os direitos reservados.</p>
-      <p>Desenvolvido com foco absoluto em privacidade, elegância e segurança do usuário.</p>
-      <p style="margin-top: 8px; font-size: 13px;">
-        <a href="mailto:wmdigitaltechs@gmail.com" style="color: var(--primary); text-decoration: none;">Contato de Suporte</a>
+      <p>© 2026 <strong>OLivro</strong> (<code>br.com.devrangel.olivro</code>) — Marcos Rangel / DevRangel.</p>
+      <p>Privacidade em primeiro lugar: offline-first, sem anúncios e sem cadastro pessoal.</p>
+      <p style="margin-top: 6px;">
+        <a href="mailto:wmdigitaltechs@gmail.com">wmdigitaltechs@gmail.com</a>
       </p>
     </footer>
-  </div>
+  </main>
 
-  <!-- Toast Notification -->
-  <div id="toast" class="toast">E-mail copiado para a área de transferência!</div>
+  <div id="toast" class="toast" role="status" aria-live="polite">E-mail copiado para a área de transferência!</div>
 
-  <!-- Scripts para Alternador de Tema & Interatividade -->
   <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      const themeToggleBtn = document.getElementById('theme-toggle');
-      const themeIcon = document.getElementById('theme-icon');
-      const themeText = document.getElementById('theme-text');
-      const htmlEl = document.documentElement;
+    (function () {
+      var themeToggleBtn = document.getElementById('theme-toggle');
+      var themeIcon = document.getElementById('theme-icon');
+      var themeText = document.getElementById('theme-text');
+      var htmlEl = document.documentElement;
 
-      // Check OS preference or saved theme
-      const savedTheme = localStorage.getItem('icurriculo_theme');
-      const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-
-      if (savedTheme) {
-        setTheme(savedTheme);
-      } else if (systemPrefersDark) {
-        setTheme('dark');
-      } else {
-        setTheme('light');
-      }
-
-      themeToggleBtn.addEventListener('click', function() {
-        const currentTheme = htmlEl.getAttribute('data-theme');
-        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-        setTheme(newTheme);
-      });
-
-      function setTheme(theme) {
+      function applyTheme(theme) {
         htmlEl.setAttribute('data-theme', theme);
-        localStorage.setItem('icurriculo_theme', theme);
+        try {
+          localStorage.setItem('olivro_privacy_theme', theme);
+        } catch (e) {}
         if (theme === 'dark') {
           themeIcon.textContent = '☀️';
           themeText.textContent = 'Modo Claro';
@@ -782,25 +685,45 @@
           themeText.textContent = 'Modo Escuro';
         }
       }
-    });
+
+      try {
+        var savedTheme = localStorage.getItem('olivro_privacy_theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          applyTheme(savedTheme);
+        } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          applyTheme('dark');
+        }
+      } catch (e) {}
+
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', function () {
+          var current = htmlEl.getAttribute('data-theme');
+          applyTheme(current === 'dark' ? 'light' : 'dark');
+        });
+      }
+    })();
 
     function copyToClipboard(text) {
-      navigator.clipboard.writeText(text).then(function() {
-        showToast("E-mail copiado para a área de transferência!");
-      }).catch(function() {
-        alert("E-mail para contato: " + text);
-      });
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          showToast('E-mail copiado para a área de transferência!');
+        }).catch(function () {
+          showToast('E-mail para contato: ' + text);
+        });
+      } else {
+        showToast('E-mail para contato: ' + text);
+      }
     }
 
     function showToast(message) {
-      const toast = document.getElementById('toast');
+      var toast = document.getElementById('toast');
+      if (!toast) return;
       toast.textContent = message;
       toast.classList.add('show');
-      setTimeout(function() {
+      setTimeout(function () {
         toast.classList.remove('show');
       }, 3000);
     }
   </script>
-
 </body>
 </html>
